@@ -1,6 +1,6 @@
 # Tic Tac Toe AI Game
 ## Project Overview
-This is a simple Tic Tac Toe game where a human player can play against an AI.  
+This is a simple Tic Tac Toe ai game where a human player can play against an AI.  
 The AI uses the Minimax algorithm to always make the best moves.  
 This means the AI cannot lose — it will either win or tie the game.
 Objective of this project is
